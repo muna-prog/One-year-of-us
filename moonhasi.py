@@ -32,7 +32,7 @@ if not st.session_state.opened:
     if st.button("👇 Tap To Open 👇"):
         st.session_state.opened = True
         st.rerun()
-    st.markdown("<br><br>")
+    st.markdown("")
     st.markdown("From Your Muna 💌")
 
 else:
