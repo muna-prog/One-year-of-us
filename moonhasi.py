@@ -109,7 +109,7 @@ else:
     st.markdown('<div class="white-box">', unsafe_allow_html=True)
     st.markdown("""
     I know, I am a little childish sometimes. Thori si ziddi, thori si drama wali. Lekin ye sab isliye hai kyunki tum mere liye itne important ho. 🫠❤️
-    Thank you for handling my childish side with so much patience. Tum gussa nahi karte, tum manate ho. Aur isi liye tum mere ho. 🫶
+    Thank you for handling my childish side with so much patience. Ap gussa nahi karte, Ap  manate bhi nae  ho. Aur fr bhi ap  mere ho. 🫶
 
     I will choose you in every new version too. 🔄❤️
     You are not just a one-day happiness for me, you have become my daily habit - like morning tea, like a prayer at night. ☕🤲
