@@ -22,13 +22,13 @@ if "opened" not in st.session_state:
 if not st.session_state.opened:
     st.markdown("<br><br>", unsafe_allow_html=True)
     st.markdown("### 🎈 🎀 🎈")
-    st.markdown("# Happy Birthday 🎂")
-    st.markdown("## Haseeb Saeen ❤️")
+    st.markdown("# Happy one year of us 🎂")
+    st.markdown("##  MOONHASI ❤️")
     st.markdown("<br>", unsafe_allow_html=True)
     st.markdown("# 🎂")
     st.markdown("### 🕯️🕯️🕯️")
     st.markdown("<br>", unsafe_allow_html=True)
-    st.markdown("**Tumhare liye ek chota sa gift hai...**")
+    st.markdown("**SURPRISE FOR YOU...**")
     if st.button("👇 Tap To Open 👇"):
         st.session_state.opened = True
         st.rerun()
@@ -39,17 +39,12 @@ else:
     st.markdown("### 🎉 ✨ 💖 ✨ 🎉")
     st.title("For You, Just Because 🤍")
     st.markdown("**My Favourite Person, My Everything**")
-    st.markdown("### ✨ 22 January ✨")
+    st.markdown("### ✨ 10 January ✨")
+
 
     try:
-        img = Image.open("haseeb.jpg")
-        st.image(img, width=300)
-    except:
-        st.write("")
-
-    try:
-        img2 = Image.open("haseeb2.jpg")
-        st.image(img2, caption="Our Fav Moment ❤️🎂", width=300)
+        img = Image.open("haseeb3.jpg")
+        st.image(img, caption="Our Fav Moment ❤️🎂", width=300)
     except:
         st.write("")
 
