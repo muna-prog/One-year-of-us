@@ -119,13 +119,11 @@ else:
     """)
     st.markdown('</div>', unsafe_allow_html=True)
 
-    if st.button("🎁 Tap Here - Surprise Hai"):
-        st.balloons()
+    if st.button("🎁 Tap To Open your gift")
+        st.pinkearts()
         st.success("I Choose You, Today, Tomorrow, Forever! ❤️")
-        st.write("From Your Muna 💌 - 22 January Forever!")
+        st.write("From Your Muna 💌 -10 january Forever!")
 
     st.markdown("---")
-    st.markdown("### 🎈 Make A Wish 🎈")
-    st.markdown("close your eyes and make a wish!")
-    st.markdown("## 🎂 🕯️🕯️🕯️")
+    
     st.markdown("Made with all my love - Muna ❤️")
