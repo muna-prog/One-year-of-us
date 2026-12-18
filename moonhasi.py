@@ -119,7 +119,7 @@ else:
     """)
     st.markdown('</div>', unsafe_allow_html=True)
 
-    if st.button("🎁 Tap To Open your gift")
+    if st.button("🎁 Tap To Open your gift"):
         st.pinkearts()
         st.success("I Choose You, Today, Tomorrow, Forever! ❤️")
         st.write("From Your Muna 💌 -10 january Forever!")
