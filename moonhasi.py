@@ -143,10 +143,10 @@ else:
 
        st.write("---")
     
-        try:
+       try:
           img = Image.open("haseeb3.jpg")
           st.image(img, caption="Our Fav Moment ❤️🎂", width=300)
-        except:
+       except:
           st.write("")
         st.success("I Choose You, Today, Tomorrow, Forever! ❤️")
         st.write("From Your Muna 💌 -10 january Forever!")
