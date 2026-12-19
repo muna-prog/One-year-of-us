@@ -130,19 +130,19 @@ else:
     <div class="heart" style="left:50%; animation-delay:1.2s">❤️</div>
     """, unsafe_allow_html=True) 
         
-    st.audio("alfaaz.mp3", autoplay=True)
-    st.balloons()
+       st.audio("alfaaz.mp3", autoplay=True)
+    
 
-    st.markdown("### 🎵 Alfaaz - For Hasi 💖")
-    st.write("Unki tareef mein kahein kya")
-    st.write("Alfaaz hi nahi hain")
-    st.write("Jo kuch mera hai sab kuch, unka")
-    st.write("Unse zyada kasam se humko")
-    st.write("Koi khaas hi nahi hai")
-    st.write("Khayaal hai bada, unka ✨")
+          st.markdown("### 🎵 Alfaaz - For Hasi 💖")
+          st.write("Unki tareef mein kahein kya")
+          st.write("Alfaaz hi nahi hain")
+          st.write("Jo kuch mera hai sab kuch, unka")
+          st.write("Unse zyada kasam se humko")
+          st.write("Koi khaas hi nahi hai")
+          st.write("Khayaal hai bada, unka ✨")
 
-    st.write("---")
-    st.write("Tumhari aur Hasi ki photo yahan ❤️")
+          st.write("---")
+    
         try:
           img = Image.open("haseeb3.jpg")
           st.image(img, caption="Our Fav Moment ❤️🎂", width=300)
