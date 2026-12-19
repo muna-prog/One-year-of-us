@@ -41,13 +41,6 @@ else:
     st.markdown("**My Favourite Person, My Everything**")
     st.markdown("### ✨ 10 January ✨")
 
-
-    try:
-        img = Image.open("haseeb3.jpg")
-        st.image(img, caption="Our Fav Moment ❤️🎂", width=300)
-    except:
-        st.write("")
-
     st.markdown('<div class="white-box">', unsafe_allow_html=True)
     st.markdown("""
     Do you know, sometimes I think about how I was before I met you? 🤔
@@ -135,7 +128,12 @@ else:
     <div class="heart" style="left:70%; animation-delay:0.8s">💗</div>
     <div class="heart" style="left:85%; animation-delay:0.4s">💕</div>
     <div class="heart" style="left:50%; animation-delay:1.2s">❤️</div>
-    """, unsafe_allow_html=True)
+    """, unsafe_allow_html=True) 
+        try:
+          img = Image.open("haseeb3.jpg")
+          st.image(img, caption="Our Fav Moment ❤️🎂", width=300)
+        except:
+          st.write("")
         st.success("I Choose You, Today, Tomorrow, Forever! ❤️")
         st.write("From Your Muna 💌 -10 january Forever!")
 
