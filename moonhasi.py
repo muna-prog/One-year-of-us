@@ -113,7 +113,7 @@ else:
     st.markdown('</div>', unsafe_allow_html=True)
 
     if st.button("🎁 Tap To Open your gift"):
-        st.markdown("""
+       st.markdown("""
     <style>
     @keyframes fall {
         0% { transform: translateY(-100px) rotate(0deg); opacity: 1; }
@@ -133,15 +133,15 @@ else:
        st.audio("alfaaz.mp3", autoplay=True)
     
 
-          st.markdown("### 🎵 Alfaaz - For Hasi 💖")
-          st.write("Unki tareef mein kahein kya")
-          st.write("Alfaaz hi nahi hain")
-          st.write("Jo kuch mera hai sab kuch, unka")
-          st.write("Unse zyada kasam se humko")
-          st.write("Koi khaas hi nahi hai")
-          st.write("Khayaal hai bada, unka ✨")
+       st.markdown("### 🎵 Alfaaz - For Hasi 💖")
+       st.write("Unki tareef mein kahein kya")
+       st.write("Alfaaz hi nahi hain")
+       st.write("Jo kuch mera hai sab kuch, unka")
+       st.write("Unse zyada kasam se humko")
+       st.write("Koi khaas hi nahi hai")
+       st.write("Khayaal hai bada, unka ✨")
 
-          st.write("---")
+       st.write("---")
     
         try:
           img = Image.open("haseeb3.jpg")
