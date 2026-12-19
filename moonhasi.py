@@ -148,9 +148,9 @@ else:
           st.image(img, caption="Our Fav Moment ❤️🎂", width=300)
        except:
           st.write("")
-    st.success("I Choose You, Today, Tomorrow, Forever! ❤️")
-    st.write("From Your Muna 💌 -10 january Forever!")
-
+       st.success("I Choose You, Today, Tomorrow, Forever! ❤️")
+       st.write("From Your Muna 💌 -10 january Forever!")
+ 
     st.markdown("---")
     
     st.markdown("Made with all my love - Muna ❤️")
