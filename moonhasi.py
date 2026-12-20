@@ -1,5 +1,14 @@
 import streamlit as st
+hide_style = """
+<style>
+#MainMenu {visibility: hidden;}
+footer {visibility: hidden;}
+header {visibility: hidden;}
+</style>
+"""
+st.markdown(hide_style, unsafe_allow_html=True)
 from PIL import Image
+
 
 st.set_page_config(page_title="For Haseeb Saeen ❤️", page_icon="🎂")
 
