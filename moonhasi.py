@@ -96,7 +96,7 @@ elif not st.session_state.opened:
 else:
     st.markdown("### 🎉 ✨ 💖 ✨ 🎉")
     st.title("For You, Just Because 🤍")
-    st.markdown(**"You're My Favourite Person🌸🎀, My Everything💍🤍 "**)
+    st.markdown("**You're My Favourite Person🌸🎀, My Everything💍🤍**")
     st.markdown("### ✨ 10 January ✨")
 
     st.markdown('<div class="white-box">', unsafe_allow_html=True)
