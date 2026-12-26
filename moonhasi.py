@@ -42,7 +42,7 @@ if not st.session_state.unlocked:
             st.rerun()
         else:
             st.error("Wrong password 🥺 Try again!")
-    st.markdown("<br><p>Hint mat mangna, tumhe pata hai 🫣</p>", unsafe_allow_html=True)
+    st.markdown("<br><p>Hint: your dob with your name🫣</p>", unsafe_allow_html=True)
 
 # ================= PAGE 2: HEY LISTEN =================
 elif not st.session_state.intro_seen:
@@ -96,7 +96,7 @@ elif not st.session_state.opened:
 else:
     st.markdown("### 🎉 ✨ 💖 ✨ 🎉")
     st.title("For You, Just Because 🤍")
-    st.markdown("**My Favourite Person, My Everything**")
+    st.markdown("** You're My Favourite Person🌸🎀, My Everything💍🤍**")
     st.markdown("### ✨ 10 January ✨")
 
     st.markdown('<div class="white-box">', unsafe_allow_html=True)
