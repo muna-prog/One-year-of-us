@@ -114,13 +114,30 @@ else:
     st.markdown("### Texts That Make Me Laugh 😂📱")
     st.markdown("""
     **"So gaya tha"** 😴 *"but you were online 2 minutes ago"*
+
+    
     **"Bhool gaya tha"** 🙄
+
+    
     **"Abi call nae kar sakta"** 📵
+
+    
     **"Mobile mama k pass tha net k liye"** 📶😂
+
+    
     **"Main dost k saath hun"** 👬
+
+
+    
     **"Kaam kar raha"** 💼
+
+    
     **"Call?"** 📞
+
+    
     **"1 sec ki video call"** 🥹📹
+
+    
     """)
     st.markdown('</div>', unsafe_allow_html=True)
 
@@ -128,13 +145,29 @@ else:
     st.markdown("### Texts That Show My Childish Behaviour 🙈💕")
     st.markdown("""
     **"Main bat nae karni."** 😤 *...aur 2 minute baad khud hi message kar deti hun*
+
+    
     **"Mujhe photos share karain"** 📸
+
+    
     **"Main nae bol rhi ap se"** 🙊
+
+    
     **"Main naraz hun"** 😡
+
+    
     **"Ap mera khayal nae rakhte"** 🥺
+
+    
     **"Ap ignore karte"** 😒
+
+    
     **"Online ho kar bhi mere msgs seen nae karte"** 👀💔
+
+    
     **"Agr apne meri bat nae maani tu main ro parun gi"** 😭
+
+    
     """)
     st.markdown('</div>', unsafe_allow_html=True)
 
@@ -144,6 +177,8 @@ else:
     Thank you for handling my childish side with so much patience. Ap gussa nahi karte, Ap manate bhi nae ho. Aur fr bhi ap mere ho. 🫶
     I will choose you in every new version too. 🔄❤️
     You are not just a one-day happiness for me, you have become my daily habit - like morning tea, like a prayer at night. ☕🤲
+
+    
     **You are that page of my story that I want to read again and again. 📖❤️**
     **- Muna**
     """)
