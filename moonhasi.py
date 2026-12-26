@@ -37,12 +37,12 @@ if not st.session_state.unlocked:
     st.markdown("**Enter Our Secret Password...**")
     password = st.text_input("Password", type="password", placeholder="Enter password...")
     if st.button("UNLOCK 💖"):
-        if password == "221hasi":
+        if password == "moonhasi":
             st.session_state.unlocked = True
             st.rerun()
         else:
             st.error("Wrong password 🥺 Try again!")
-    st.markdown("<br><p>Hint: your dob with your name🫣</p>", unsafe_allow_html=True)
+    st.markdown("<br><p>Hint: Our names 🫣</p>", unsafe_allow_html=True)
 
 # ================= PAGE 2: HEY LISTEN =================
 elif not st.session_state.intro_seen:
