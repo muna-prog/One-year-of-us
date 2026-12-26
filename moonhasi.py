@@ -54,7 +54,7 @@ elif not st.session_state.intro_seen:
     # Couple photo - pehle us.jpg try karega, warna haseeb3.jpg
     try:
         img = Image.open("us.jpg")
-        st.image(img, caption="Us ❤️ - My Favourite Us", use_container_width=True)
+        st.image(img, caption=" ❤️ - You're mine forever", use_container_width=True)
     except:
         try:
             img = Image.open("haseeb3.jpg")
@@ -65,11 +65,11 @@ elif not st.session_state.intro_seen:
     st.markdown("<br>", unsafe_allow_html=True)
     st.markdown('<div class="white-box">', unsafe_allow_html=True)
     st.markdown("""
-    **Tumhe pata hai?**
+    **Apko pata haii?**
     Ye ek saal sirf ek saal nahi tha...
     Ye meri zindagi ka sab se khoobsurat saal tha. 🥺
-    Tumse milne se pehle mujhe nahi pata tha ke koi insaan itna apna bhi lag sakta hai.
-    Aage jo kuch hai, wo sab tumhare liye hai...
+    Apse milne se pehle mujhe nahi pata tha ke koi insaan itna apna bhi lag sakta hai.
+    Aage jo kuch hai, wo sab Apky liye hai💍🤍🌸...
     """)
     st.markdown('</div>', unsafe_allow_html=True)
     st.markdown("<br>", unsafe_allow_html=True)
